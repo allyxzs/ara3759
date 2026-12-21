@@ -1,0 +1,10 @@
+name: ara3759
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Focus & Pomodoro Routine Coach — plans a gentle time routine for focus days: sessions, milestones, review time and a 4-week goal (ARA 3759, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3759:
+    main: src/main.cr
