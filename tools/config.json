@@ -1,0 +1,33 @@
+{
+ "n": 3759,
+ "name": "Focus & Pomodoro Routine Coach",
+ "function": "plans a gentle time routine for focus days: sessions, milestones, review time and a 4-week goal",
+ "palette": "#f43f5e",
+ "layout": "orbit",
+ "port": 37590,
+ "defaults": [
+  3.0,
+  25.0,
+  8.0,
+  25.0
+ ],
+ "result": [
+  1.25,
+  24.0,
+  18.75,
+  12.0
+ ],
+ "inputs": [
+  "Routine sessions per week",
+  "Minutes per session",
+  "Milestones per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Routine hours per week",
+  "Milestones per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"68\" r=\"38\" fill=\"none\" stroke=\"#f43f5e\" stroke-width=\"8\"/><path d=\"M60 68 V44 M60 68 L78 78\" stroke=\"#f43f5e\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M46 14 H74 M60 14 V30\" stroke=\"#f43f5e\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
